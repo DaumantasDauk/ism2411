@@ -8,14 +8,15 @@
 
 1. Install the required packages:
    ```
-   pip install pandas numpy matplotlib
+   pip install pandas numpy matplotlib seaborn
    ```
-2. From the `capstone` folder, run:
+2. From the `capstone` folder, run the two scripts in order:
    ```
-   python finance_analysis/capstone_dauksevicius.py
+   python finance_analysis/cleaner.py
+   python finance_analysis/filter.py
    ```
 
-The script cleans the raw dataset (`data/capstone_finance.csv`), saves the cleaned version to `data/clean_data.csv`, answers the business questions, and saves every chart to `charts/`. Close each chart window to continue to the next one.
+`cleaner.py` cleans the raw dataset (`data/capstone_finance.csv`) and saves the cleaned version to `data/clean_data.csv`. `filter.py` answers the business questions and saves every chart to `charts/`. Close each chart window to continue to the next one.
 
 ## Project Structure
 
@@ -26,7 +27,8 @@ capstone/
 │   ├── data/
 │   │   ├── capstone_finance.csv     ← raw dataset
 │   │   └── clean_data.csv           ← cleaned dataset
-│   ├── capstone_dauksevicius.py     ← cleaning + analysis script
+│   ├── cleaner.py                   ← data cleaning
+│   ├── filter.py                    ← analysis and charts
 │   └── Business questions.pdf       ← report
 ├── .gitignore
 └── README.md
