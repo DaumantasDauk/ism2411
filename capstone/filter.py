@@ -35,7 +35,7 @@ df = pd.read_csv(DATA_FILE)
 #checking why is profit negative
 print(df["profit"].describe())
 print(df.groupby("loan_status")["profit"].agg(["count", "sum", "mean"]))
-#the losses are of way higher amount than gains
+#the losses are of way higher amount than gains, so the mean profit is negative, even though there are more profitable loans than unprofitable ones
 
 
 by_credit_score = df.groupby("credit_score")["profit"].sum().reset_index()
@@ -69,6 +69,7 @@ plt.savefig(CHART_DIR / "q2_profit_by_interest_rate.png", dpi=300)
 plt.show()
 #high interest rate - higher losses, low interest rate - more stable gains
 #are interest rates impacted by credit score
+print("calculating correlation...")
 print(df[["interest_rate", "credit_score"]].corr())
 #Once the credit score increases, the interest rate decreases
 
