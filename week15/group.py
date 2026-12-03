@@ -1,3 +1,8 @@
+#1.The charts should be readable with clear titles, axis labels, and legends where appropriate.
+#3. All of the code should be readable, though extra practise would not hurt.
+
+
+
 import os
 import pandas as pd
 import matplotlib.pyplot as plt
