@@ -10,13 +10,12 @@
    ```
    pip install pandas numpy matplotlib seaborn
    ```
-2. From the `capstone` folder, run the two scripts in order:
+2. From the `capstone` folder, run:
    ```
-   python finance_analysis/cleaner.py
-   python finance_analysis/filter.py
+   python finance_analysis/capstone.py
    ```
 
-`cleaner.py` cleans the raw dataset (`data/capstone_finance.csv`) and saves the cleaned version to `data/clean_data.csv`. `filter.py` answers the business questions and saves every chart to `charts/`. Close each chart window to continue to the next one.
+`capstone.py` cleans the raw dataset (`data/capstone_finance.csv`), saves the cleaned version to `data/clean_data.csv`, then answers the business questions and saves every chart to `charts/`. Close each chart window to continue to the next one.
 
 ## Project Structure
 
@@ -27,8 +26,7 @@ capstone/
 │   ├── data/
 │   │   ├── capstone_finance.csv     ← raw dataset
 │   │   └── clean_data.csv           ← cleaned dataset
-│   ├── cleaner.py                   ← data cleaning
-│   ├── filter.py                    ← analysis and charts
+│   ├── capstone.py                  ← data cleaning, analysis and charts
 │   └── Business questions.pdf       ← report
 ├── .gitignore
 └── README.md
